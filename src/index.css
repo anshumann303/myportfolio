@@ -617,6 +617,8 @@ body.recruiter-mode .bg-zinc-800 { background-color: #e4e4e7 !important; }
 
 /* Text colours */
 body.recruiter-mode .text-white      { color: #111111 !important; }
+body.recruiter-mode .text-zinc-100   { color: #1a1a1a !important; }
+body.recruiter-mode .text-zinc-200   { color: #222222 !important; }
 body.recruiter-mode .text-zinc-300   { color: #333333 !important; }
 body.recruiter-mode .text-zinc-400   { color: #555555 !important; }
 body.recruiter-mode .text-zinc-500   { color: #777777 !important; }
@@ -628,7 +630,29 @@ body.recruiter-mode .border-zinc-800         { border-color: rgba(0,0,0,0.10) !i
 body.recruiter-mode .border-zinc-700         { border-color: rgba(0,0,0,0.15) !important; }
 
 /* Section divider lines */
-body.recruiter-mode .bg-zinc-800 { background-color: rgba(0,0,0,0.12) !important; }
+body.recruiter-mode .bg-zinc-800:not([data-dark-frame] *) { background-color: rgba(0,0,0,0.12) !important; }
+
+/* ── EXCLUDE dark device frame (PlayGames) from ALL recruiter-mode overrides ── */
+body.recruiter-mode [data-dark-frame] .text-white,
+body.recruiter-mode [data-dark-frame] .text-zinc-100,
+body.recruiter-mode [data-dark-frame] .text-zinc-200,
+body.recruiter-mode [data-dark-frame] .text-zinc-300,
+body.recruiter-mode [data-dark-frame] .text-zinc-400,
+body.recruiter-mode [data-dark-frame] .text-zinc-500,
+body.recruiter-mode [data-dark-frame] .text-zinc-600 { color: revert !important; }
+
+body.recruiter-mode [data-dark-frame] .bg-black,
+body.recruiter-mode [data-dark-frame] .bg-zinc-950,
+body.recruiter-mode [data-dark-frame] .bg-zinc-900,
+body.recruiter-mode [data-dark-frame] .bg-zinc-900:hover,
+body.recruiter-mode [data-dark-frame] .hover\:bg-zinc-800:hover,
+body.recruiter-mode [data-dark-frame] .bg-zinc-800 { background-color: revert !important; border-color: revert !important; }
+
+body.recruiter-mode [data-dark-frame] .border-white\/\[0\.06\],
+body.recruiter-mode [data-dark-frame] .border-zinc-800,
+body.recruiter-mode [data-dark-frame] .border-zinc-700 { border-color: revert !important; }
+
+body.recruiter-mode [data-dark-frame] .h-\[1px\] { background-color: revert !important; }
 
 /* Badge / pill chips (inline code-style spans) */
 body.recruiter-mode .bg-zinc-900.border.border-zinc-800 {

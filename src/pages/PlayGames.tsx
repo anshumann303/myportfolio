@@ -332,6 +332,7 @@ const PlayGames = () => {
         {/* Device Frame */}
       <motion.div 
         layout
+        data-dark-frame
         initial={{ y: 50, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
         transition={{ type: "spring", damping: 25, stiffness: 120 }}
