@@ -84,7 +84,7 @@ const AboutScreen = () => {
               <a href="https://sipnaengg.ac.in/" target="_blank" rel="noreferrer" className="text-[#8B949E] hover:text-[#58A6FF] hover:underline cursor-pointer transition-colors whitespace-pre">  Sipna College of Engineering & Technology, Amravati (2024 – 2027)</a><br />
               <span className="text-[#D2A8FF]">  SGPA: 6.8</span><br /><br />
               <span className="text-[#3FB950]">- Diploma in Electronics & Telecommunication</span><br />
-              <span className="text-[#8B949E] whitespace-pre">  Government Polytechnic, Amravati (2021 – 2024)</span><br />
+              <a href="https://www.gpamravati.ac.in/gpamravati_new/" target="_blank" rel="noreferrer" className="text-[#8B949E] hover:text-[#58A6FF] hover:underline cursor-pointer transition-colors whitespace-pre">  Government Polytechnic, Amravati (2021 – 2024)</a><br />
               <span className="text-[#D2A8FF]">  Percentage: 82.32%</span>
             </div>
 

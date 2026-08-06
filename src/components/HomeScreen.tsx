@@ -4,8 +4,11 @@ import SkillsMarquee from './SkillsMarquee';
 import { Github, Twitter, Linkedin, Mail, ArrowUpRight, X, Gamepad2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { CustomBanner } from './CustomBanner';
+import { useMode } from '../contexts/ModeContext';
 
 export const HomeScreen = () => {
+  const { mode } = useMode();
+  const isDark = mode === 'developer';
   const [photoOpen, setPhotoOpen] = useState(false);
   const [bannerOpen, setBannerOpen] = useState(false);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -100,7 +103,11 @@ export const HomeScreen = () => {
               href="https://drive.google.com/file/d/1PlWCqyGu3i6vJj5k860gZiksWAKrrsI7/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-zinc-900/90 text-white hover:bg-zinc-800 active:scale-95 transition-all border border-zinc-600 shadow-md backdrop-blur-md"
+              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold active:scale-95 transition-all border shadow-md backdrop-blur-md ${
+                isDark
+                  ? 'bg-zinc-900/90 text-white hover:bg-zinc-800 border-zinc-600'
+                  : 'bg-white/90 text-zinc-800 hover:bg-white border-zinc-300'
+              }`}
             >
               <ArrowUpRight className="w-3.5 h-4.5" />
               Resume
@@ -321,7 +328,11 @@ export const HomeScreen = () => {
             {/* Spotify-inspired interactive player card */}
             <div
               className="rounded-xl overflow-hidden border border-white/[0.06]"
-              style={{ background: 'linear-gradient(135deg, #1a3a3a 0%, #121212 60%)' }}
+              style={{
+                background: isDark
+                  ? 'linear-gradient(135deg, #1a3a3a 0%, #121212 60%)'
+                  : 'linear-gradient(135deg, #e8f5e9 0%, #f5f5f5 60%)'
+              }}
             >
               {/* Top row: album art + info + equalizer/play */}
               <div className="flex items-center gap-3 px-4 pt-4 pb-3">
@@ -336,9 +347,9 @@ export const HomeScreen = () => {
 
                 {/* Track info */}
                 <div className="flex-1 min-w-0">
-                  <p className="text-white text-sm font-bold truncate leading-tight">Sunn Raha Hai</p>
-                  <p className="text-zinc-400 text-xs truncate mt-0.5">Ankit Tiwari</p>
-                  <p className="text-zinc-500 text-[10px] truncate mt-0.5">Aashiqui 2 · 2013</p>
+                  <p className={`text-sm font-bold truncate leading-tight ${isDark ? 'text-white' : 'text-zinc-900'}`}>Sunn Raha Hai</p>
+                  <p className={`text-xs truncate mt-0.5 ${isDark ? 'text-zinc-400' : 'text-zinc-600'}`}>Ankit Tiwari</p>
+                  <p className={`text-[10px] truncate mt-0.5 ${isDark ? 'text-zinc-500' : 'text-zinc-400'}`}>Aashiqui 2 · 2013</p>
                 </div>
 
                 {/* Equalizer (animates only when playing) OR static bars when paused */}
@@ -364,7 +375,7 @@ export const HomeScreen = () => {
               <div className="px-4 pb-3">
                 {/* Seek bar */}
                 <div
-                  className="relative h-1 bg-white/10 rounded-full cursor-pointer group/bar"
+                  className={`relative h-1 rounded-full cursor-pointer group/bar ${isDark ? 'bg-white/10' : 'bg-black/10'}`}
                   onClick={(e) => {
                     const rect = e.currentTarget.getBoundingClientRect();
                     const pct = (e.clientX - rect.left) / rect.width;
@@ -387,18 +398,18 @@ export const HomeScreen = () => {
 
                 {/* Time labels */}
                 <div className="flex justify-between mt-1.5">
-                  <span className="text-zinc-600 text-[9px] tabular-nums">
+                  <span className={`text-[9px] tabular-nums ${isDark ? 'text-zinc-600' : 'text-zinc-400'}`}>
                     {Math.floor(currentTime / 60)}:{String(Math.floor(currentTime % 60)).padStart(2, '0')}
                   </span>
-                  <span className="text-zinc-600 text-[9px]">Preview · 0:30</span>
-                  <span className="text-zinc-600 text-[9px] tabular-nums">
+                  <span className={`text-[9px] ${isDark ? 'text-zinc-600' : 'text-zinc-400'}`}>Preview · 0:30</span>
+                  <span className={`text-[9px] tabular-nums ${isDark ? 'text-zinc-600' : 'text-zinc-400'}`}>
                     0:{String(Math.floor(duration)).padStart(2, '0')}
                   </span>
                 </div>
               </div>
 
               {/* Bottom bar: play button + Spotify branding */}
-              <div className="flex items-center justify-between px-4 py-2 border-t border-white/[0.05]">
+              <div className={`flex items-center justify-between px-4 py-2 border-t ${isDark ? 'border-white/[0.05]' : 'border-black/[0.06]'}`}>
                 {/* Play / Pause button */}
                 <button
                   onClick={() => {

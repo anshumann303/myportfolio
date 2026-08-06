@@ -171,8 +171,9 @@ const SkillsScreen = () => {
         >
           <h3 className="text-xs font-mono text-[#8B949E] uppercase tracking-widest">Certifications</h3>
           {[
-            { name: "Data Structures & Algorithms in C++", org: "Codetantra", type: "lab_practicals", href: 'https://drive.google.com/file/d/12aX9JQ50mf9VfFU4D5Nq7GItDCJ3yjxf/view?usp=sharing' },
-            { name: "Java Programming", org: "Codetantra", type: "lab_practicals", href: 'https://drive.google.com/file/d/1VghN2nvLFVZThKYlk2wJuLCuNmnAz3FX/view?usp=sharing' },
+            { name: "Oracle OCI Generative AI Professional", org: "Oracle", type: "professional_cert", href: 'https://catalog-education.oracle.com/ords/certview/sharebadge?id=994BB70D224E5225C33DD5051ABEA227DEAC9079E544BD061235FE874C7B1B1A' },
+            { name: "Naukri Young Turks NAT", org: "Naukri Campus", type: "achievement", href: 'https://www.naukri.com/campus/certificates/young_turks25_round_1_achievement/v0/68d9ba5e7659006d373b33f5?utm_source=certificate&utm_medium=copy&utm_campaign=68d9ba5e7659006d373b33f5' },
+            { name: "GenAI Buildathon — OpenAI × NxtWave", org: "NxtWave", type: "workshop", href: 'https://cdn1.ccbp.in/misc/workshop-openai-nxtwave-buildathon-genai-online-workshop-participation/O51D2AB2NS.png' },
           ].map((cert) => (
             <a
               key={cert.name}

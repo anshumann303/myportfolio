@@ -112,7 +112,7 @@ export const LiveActivity = () => {
         {/* ── Certifications & Achievements ── */}
         <SectionHeader title="Certifications & Achievements" />
         <div className="space-y-3 mb-16">
-          <a href="https://drive.google.com/drive/folders/1z3-tvjY5U1OP90Dls4IfLwV10E8e4qij?usp=sharing" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
+          <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=994BB70D224E5225C33DD5051ABEA227DEAC9079E544BD061235FE874C7B1B1A" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
             <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
               <Award className="w-5 h-5 text-amber-400" />
             </div>
@@ -124,7 +124,7 @@ export const LiveActivity = () => {
               <p className="text-xs text-zinc-400 mt-0.5">Oracle Cloud Infrastructure Certification</p>
             </div>
           </a>
-          <a href="#" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
+          <a href="https://www.naukri.com/campus/certificates/young_turks25_round_1_achievement/v0/68d9ba5e7659006d373b33f5?utm_source=certificate&utm_medium=copy&utm_campaign=68d9ba5e7659006d373b33f5" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
             <div className="w-10 h-10 rounded-lg bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
               <Trophy className="w-5 h-5 text-yellow-400" />
             </div>
@@ -136,7 +136,7 @@ export const LiveActivity = () => {
               <p className="text-xs text-zinc-400 mt-0.5">Qualified for National Aptitude Test by Naukri</p>
             </div>
           </a>
-          <a href="#" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
+          <a href="https://cdn1.ccbp.in/misc/workshop-openai-nxtwave-buildathon-genai-online-workshop-participation/O51D2AB2NS.png" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
             <div className="w-10 h-10 rounded-lg bg-blue-500/10 border border-blue-500/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
               <Award className="w-5 h-5 text-blue-400" />
             </div>
@@ -167,7 +167,7 @@ export const LiveActivity = () => {
               <span className="text-[11px] text-zinc-400 font-mono tracking-wider flex-shrink-0 mt-1 sm:mt-0">2024 – 2027</span>
             </div>
           </a>
-          <div className="block p-5 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
+          <a href="https://www.gpamravati.ac.in/gpamravati_new/" target="_blank" rel="noreferrer" className="block p-5 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
             <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-2">
               <div>
                 <div className="flex items-center gap-2">
@@ -179,7 +179,7 @@ export const LiveActivity = () => {
               </div>
               <span className="text-[11px] text-zinc-400 font-mono tracking-wider flex-shrink-0 mt-1 sm:mt-0">2021 – 2024</span>
             </div>
-          </div>
+          </a>
         </div>
 
         {/* ── GitHub Live Dashboard ── */}

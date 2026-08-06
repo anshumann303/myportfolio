@@ -154,7 +154,7 @@ const HomeScreen = ({ onNavigate }: HomeScreenProps) => {
 
         {/* Achievement */}
         <motion.a
-          href="https://drive.google.com/drive/folders/1z3-tvjY5U1OP90Dls4IfLwV10E8e4qij?usp=sharing"
+          href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=994BB70D224E5225C33DD5051ABEA227DEAC9079E544BD061235FE874C7B1B1A"
           target="_blank"
           rel="noreferrer"
           initial={{ opacity: 0 }}
