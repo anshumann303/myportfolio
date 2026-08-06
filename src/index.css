@@ -633,26 +633,29 @@ body.recruiter-mode .border-zinc-700         { border-color: rgba(0,0,0,0.15) !i
 body.recruiter-mode .bg-zinc-800:not([data-dark-frame] *) { background-color: rgba(0,0,0,0.12) !important; }
 
 /* ── EXCLUDE dark device frame (PlayGames) from ALL recruiter-mode overrides ── */
-body.recruiter-mode [data-dark-frame] .text-white,
-body.recruiter-mode [data-dark-frame] .text-zinc-100,
-body.recruiter-mode [data-dark-frame] .text-zinc-200,
-body.recruiter-mode [data-dark-frame] .text-zinc-300,
-body.recruiter-mode [data-dark-frame] .text-zinc-400,
-body.recruiter-mode [data-dark-frame] .text-zinc-500,
-body.recruiter-mode [data-dark-frame] .text-zinc-600 { color: revert !important; }
+/* Restore original Tailwind text colors inside the dark device */
+body.recruiter-mode [data-dark-frame] .text-white    { color: #ffffff !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-100 { color: #f4f4f5 !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-200 { color: #e4e4e7 !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-300 { color: #d4d4d8 !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-400 { color: #a1a1aa !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-500 { color: #71717a !important; }
+body.recruiter-mode [data-dark-frame] .text-zinc-600 { color: #52525b !important; }
 
-body.recruiter-mode [data-dark-frame] .bg-black,
-body.recruiter-mode [data-dark-frame] .bg-zinc-950,
-body.recruiter-mode [data-dark-frame] .bg-zinc-900,
-body.recruiter-mode [data-dark-frame] .bg-zinc-900:hover,
-body.recruiter-mode [data-dark-frame] .hover\:bg-zinc-800:hover,
-body.recruiter-mode [data-dark-frame] .bg-zinc-800 { background-color: revert !important; border-color: revert !important; }
+/* Restore original dark backgrounds inside the device */
+body.recruiter-mode [data-dark-frame] .bg-black      { background-color: #000000 !important; }
+body.recruiter-mode [data-dark-frame] .bg-zinc-950   { background-color: #09090b !important; }
+body.recruiter-mode [data-dark-frame] .bg-zinc-900   { background-color: #18181b !important; }
+body.recruiter-mode [data-dark-frame] .bg-zinc-900:hover { background-color: #18181b !important; }
+body.recruiter-mode [data-dark-frame] .hover\:bg-zinc-800:hover { background-color: #27272a !important; }
+body.recruiter-mode [data-dark-frame] .bg-zinc-800   { background-color: #27272a !important; }
 
-body.recruiter-mode [data-dark-frame] .border-white\/\[0\.06\],
-body.recruiter-mode [data-dark-frame] .border-zinc-800,
-body.recruiter-mode [data-dark-frame] .border-zinc-700 { border-color: revert !important; }
+/* Restore original dark borders inside the device */
+body.recruiter-mode [data-dark-frame] .border-white\/\[0\.06\] { border-color: rgba(255,255,255,0.06) !important; }
+body.recruiter-mode [data-dark-frame] .border-zinc-800        { border-color: #27272a !important; }
+body.recruiter-mode [data-dark-frame] .border-zinc-700        { border-color: #3f3f46 !important; }
 
-body.recruiter-mode [data-dark-frame] .h-\[1px\] { background-color: revert !important; }
+body.recruiter-mode [data-dark-frame] .h-\[1px\] { background-color: #27272a !important; }
 
 /* Badge / pill chips (inline code-style spans) */
 body.recruiter-mode .bg-zinc-900.border.border-zinc-800 {
