@@ -65,9 +65,9 @@ function useVisitorCount() {
   const [count, setCount] = useState<number | null>(null);
 
   useEffect(() => {
-    fetch('https://api.counterapi.dev/v1/anshumanlawankar/portfolio/up')
+    fetch('https://counterapi.com/api/anshumanlawankar/portfolio/up')
       .then(r => r.json())
-      .then(data => setCount(data.count))
+      .then(data => setCount(data.value))
       .catch(() => setCount(null));
   }, []);
 
@@ -94,7 +94,7 @@ const FloatingHeader = () => {
       <div className={`w-[1px] h-2.5 ${isDark ? 'bg-zinc-800' : 'bg-zinc-200'}`} />
         <div className="flex items-center gap-1.5">
           <span>VIEWS</span>
-          <span className="text-zinc-300">{views !== null ? views : '...'}</span>
+          <span className={isDark ? 'text-zinc-300' : 'text-zinc-700'}>{views !== null ? views : '...'}</span>
         </div>
       </div>
 
