@@ -65,7 +65,7 @@ function useVisitorCount() {
   const [count, setCount] = useState<number | null>(null);
 
   useEffect(() => {
-    fetch('https://counterapi.com/api/anshumanlawankar/portfolio/up')
+    fetch('https://counterapi.com/api/anshumanlawankar/view/portfolio')
       .then(r => r.json())
       .then(data => setCount(data.value))
       .catch(() => setCount(null));
