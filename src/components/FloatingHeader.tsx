@@ -44,7 +44,7 @@ function useWeather() {
 
   useEffect(() => {
     const url = `https://api.open-meteo.com/v1/forecast?latitude=${AMRAVATI_LAT}&longitude=${AMRAVATI_LON}&current=temperature_2m,weathercode&temperature_unit=celsius&timezone=Asia%2FKolkata`;
-    
+
     fetch(url)
       .then(r => r.json())
       .then(data => {
@@ -83,15 +83,14 @@ const FloatingHeader = () => {
   const weather = getWeatherInfo(code);
 
   return (
-    <header className={`fixed top-6 left-1/2 -translate-x-1/2 z-50 rounded-full backdrop-blur-xl border shadow-2xl py-2.5 px-5 flex items-center gap-6 w-auto transition-colors duration-300 ${
-      isDark
-        ? 'bg-zinc-950/85 border-zinc-800/80 text-zinc-300'
-        : 'bg-white/90 border-zinc-200/80 text-zinc-700 shadow-zinc-200/60'
-    }`}>
+    <header className={`fixed top-6 left-1/2 -translate-x-1/2 z-50 rounded-full backdrop-blur-xl border shadow-2xl py-2.5 px-5 flex items-center gap-6 w-auto transition-colors duration-300 ${isDark
+      ? 'bg-zinc-950/85 border-zinc-800/80 text-zinc-300'
+      : 'bg-white/90 border-zinc-200/80 text-zinc-700 shadow-zinc-200/60'
+      }`}>
       {/* Live clock & Views */}
       <div className="flex items-center gap-3 text-[10px] font-mono tracking-widest text-zinc-500">
         <div>{time}</div>
-      <div className={`w-[1px] h-2.5 ${isDark ? 'bg-zinc-800' : 'bg-zinc-200'}`} />
+        <div className={`w-[1px] h-2.5 ${isDark ? 'bg-zinc-800' : 'bg-zinc-200'}`} />
         <div className="flex items-center gap-1.5">
           <span>VIEWS</span>
           <span className={isDark ? 'text-zinc-300' : 'text-zinc-700'}>{views !== null ? views : '...'}</span>
@@ -101,11 +100,10 @@ const FloatingHeader = () => {
       <div className={`w-[1px] h-3 ${isDark ? 'bg-zinc-800' : 'bg-zinc-200'}`} />
 
       {/* Weather - Amravati */}
-      <div className={`flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[10px] sm:text-xs border ${
-        isDark
-          ? 'bg-[#18181b] border-white/[0.06] text-zinc-300'
-          : 'bg-zinc-100 border-zinc-200 text-zinc-700'
-      }`}>
+      <div className={`flex items-center gap-2 sm:gap-3 px-3 sm:px-4 py-1.5 sm:py-2 rounded-full text-[10px] sm:text-xs border ${isDark
+        ? 'bg-[#18181b] border-white/[0.06] text-zinc-300'
+        : 'bg-zinc-100 border-zinc-200 text-zinc-700'
+        }`}>
         <span className="text-zinc-400">Amravati</span>
         {loading ? (
           <span className="text-zinc-500 text-[10px]">...</span>
