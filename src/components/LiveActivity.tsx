@@ -54,31 +54,31 @@ const lightTheme = { light: ['#ebedf0','#9be9a8','#40c463','#30a14e','#216e39'],
 
 const PINNED_REPOS = [
   {
-    name: 'DSA-PRACTICE',
-    description: 'Data structures and algorithms practice problems and solutions.',
-    html_url: 'https://github.com/anshumann303/DSA-PRACTICE',
+    name: 'Giftwise-Customer-Retention-RFM-Segmentation',
+    description: 'RFM segmentation and customer retention analysis on 1.07M rows of UK retail data using Excel, SQL, Python and Power BI.',
+    html_url: 'https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation',
     language: 'Python',
     stargazers_count: 1,
     forks_count: 0,
-    topics: ['Python', 'DSA'],
+    topics: ['Python', 'Power BI', 'SQL'],
   },
   {
-    name: 'AI-video-assistant',
-    description: 'AI video assistant leveraging modern APIs.',
-    html_url: 'https://github.com/anshumann303/AI-video-assistant',
+    name: 'Corporate-Banking-Profitability-and-Risk-Dashboard',
+    description: 'Three-page Power BI report with 35+ DAX measures covering NIM, Cost of Funds and DPD exposure for 120 simulated banking clients.',
+    html_url: 'https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard',
+    language: 'DAX',
+    stargazers_count: 1,
+    forks_count: 0,
+    topics: ['Power BI', 'DAX', 'Excel'],
+  },
+  {
+    name: 'Zomato-EDA-Analysis',
+    description: 'Exploratory data analysis of 148 Bangalore restaurant listings with statistical testing on the online-ordering rating gap.',
+    html_url: 'https://github.com/anshumann303/Zomato-EDA-Analysis',
     language: 'Python',
     stargazers_count: 1,
     forks_count: 0,
-    topics: ['Python', 'AI'],
-  },
-  {
-    name: 'chefcognito',
-    description: 'An intelligent recipe and culinary assistant application.',
-    html_url: 'https://github.com/anshumann303/chefcognito',
-    language: 'TypeScript',
-    stargazers_count: 1,
-    forks_count: 0,
-    topics: ['TypeScript', 'Fullstack'],
+    topics: ['Python', 'Pandas', 'Seaborn'],
   },
 ];
 
@@ -112,6 +112,18 @@ export const LiveActivity = () => {
         {/* ── Certifications & Achievements ── */}
         <SectionHeader title="Certifications & Achievements" />
         <div className="space-y-3 mb-16">
+          <a href="https://sheryians.com/certificate/365143143700671818ccfa62" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
+            <div className="w-10 h-10 rounded-lg bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
+              <BookOpen className="w-5 h-5 text-emerald-400" />
+            </div>
+            <div className="flex-1">
+              <div className="flex items-center justify-between">
+                <p className="text-sm font-medium text-white group-hover:text-emerald-400 transition-colors">Complete Data Analytics Course</p>
+                <ExternalLink className="w-3.5 h-3.5 text-zinc-600 group-hover:text-emerald-400 transition-colors" />
+              </div>
+              <p className="text-xs text-zinc-400 mt-0.5">Sheryians Coding School</p>
+            </div>
+          </a>
           <a href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=994BB70D224E5225C33DD5051ABEA227DEAC9079E544BD061235FE874C7B1B1A" target="_blank" rel="noreferrer" className="flex items-start gap-4 p-4 rounded-xl bg-zinc-900 border border-zinc-800 hover:bg-gradient-to-r hover:from-zinc-800 hover:to-zinc-700/50 transition-all group">
             <div className="w-10 h-10 rounded-lg bg-amber-500/10 border border-amber-500/20 flex items-center justify-center flex-shrink-0 group-hover:scale-110 transition-transform">
               <Award className="w-5 h-5 text-amber-400" />
@@ -371,7 +383,7 @@ export const LiveActivity = () => {
           </div>
         )}
 
-        <p className="mt-8 text-sm text-zinc-500 italic">I code daily, share openly, and ship relentlessly — turning ideas into reality.</p>
+        <p className="mt-8 text-sm text-zinc-500 italic">I analyse daily, share openly, and ship insights that move decisions forward.</p>
       </div>
     </div>
   );

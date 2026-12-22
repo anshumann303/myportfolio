@@ -8,7 +8,7 @@ import {
 import { Link, useNavigate, useLocation } from 'react-router-dom';
 import FloatingHeader from '../components/FloatingHeader';
 
-type AppType = 'home' | 'game2048' | 'hextris' | 'dino' | 'tetris' | 'subway' | 'flappy' | 'spotify' | 'resumify' | 'chefcognito' | 'aivideo';
+type AppType = 'home' | 'game2048' | 'hextris' | 'dino' | 'tetris' | 'subway' | 'flappy' | 'spotify' | 'giftwise' | 'banking' | 'zomato';
 
 const SquircleIcon = ({ 
   imgUrl, 
@@ -245,9 +245,9 @@ const PlayGames = () => {
     { id: 'subway', name: 'Surfers', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={TrainFront} gradient="from-amber-400 to-yellow-600" alt="Subway Surfers" /> },
     { id: 'flappy', name: 'Flappy', icon: <SquircleIcon imgUrl="https://upload.wikimedia.org/wikipedia/en/0/0a/Flappy_Bird_icon.png" FallbackIcon={Bird} gradient="from-sky-300 to-blue-500" alt="Flappy Bird" /> },
     { id: 'projects_folder', name: 'Projects', isFolder: true, folderApps: [
-      { id: 'resumify', name: 'RESUMIFY', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Globe} gradient="from-emerald-400 to-teal-600" alt="RESUMIFY" />, appId: 'resumify' },
-      { id: 'chefcognito', name: 'ChefCognito', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Activity} gradient="from-blue-500 to-indigo-600" alt="ChefCognito" />, appId: 'chefcognito' },
-      { id: 'aivideo', name: 'AI Video', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Hexagon} gradient="from-amber-400 to-orange-600" alt="AI Video Assistant" />, appId: 'aivideo' }
+      { id: 'giftwise', name: 'GiftWise', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Globe} gradient="from-emerald-400 to-teal-600" alt="GiftWise RFM" />, link: 'https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation' },
+      { id: 'banking', name: 'Banking', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Activity} gradient="from-blue-500 to-indigo-600" alt="Banking Dashboard" />, link: 'https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard' },
+      { id: 'zomato', name: 'Zomato EDA', icon: <SquircleIcon imgUrl="invalid-url" FallbackIcon={Hexagon} gradient="from-amber-400 to-orange-600" alt="Zomato EDA" />, link: 'https://github.com/anshumann303/Zomato-EDA-Analysis' }
     ], icon: (
       <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-full bg-white/20 backdrop-blur-sm shadow-sm flex items-center justify-center border border-white/30 group-hover:scale-95 transition-transform duration-200">
         <Folder size={22} className="text-white drop-shadow-md" fill="currentColor" opacity={0.8} />
@@ -456,82 +456,76 @@ const PlayGames = () => {
             )}
 
             {/* ARCADE / GAME SCREENS */}
-            {activeApp === 'resumify' && (
-              <motion.div 
-                key="resumify"
+            {activeApp === 'giftwise' && (
+              <motion.div
+                key="giftwise"
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 50 }}
                 transition={{ type: "spring", damping: 25, stiffness: 200 }}
-                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-black"
+                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-zinc-900 flex flex-col items-center justify-center gap-6 p-8"
               >
-                <a 
-                  href="https://resumify-pearl.vercel.app/" 
-                  target="_blank" 
+                <div className="text-center space-y-2">
+                  <h2 className="text-white text-xl font-bold">GiftWise — Customer Retention & RFM</h2>
+                  <p className="text-zinc-400 text-sm max-w-sm">GitHub repositories cannot be shown in an iframe. Click below to open the project on GitHub.</p>
+                </div>
+                <a
+                  href="https://github.com/anshumann303/Giftwise-Customer-Retention-RFM-Segmentation"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute top-4 right-4 px-4 py-2 bg-black/50 hover:bg-black/70 backdrop-blur-md border border-white/20 text-white text-sm font-medium rounded-full z-50 flex items-center gap-2 transition-colors pointer-events-auto"
+                  className="flex items-center gap-2 px-6 py-3 bg-emerald-500 hover:bg-emerald-400 text-black font-semibold rounded-full transition-colors"
                 >
                   <ExternalLink size={16} />
-                  Go to Project Website
+                  Open on GitHub
                 </a>
-                <iframe 
-                  src="https://resumify-pearl.vercel.app/" 
-                  className="w-full h-full border-none pointer-events-auto bg-white"
-                  title="RESUMIFY"
-                  sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
-                />
               </motion.div>
             )}
-            {activeApp === 'chefcognito' && (
-              <motion.div 
-                key="chefcognito"
+            {activeApp === 'banking' && (
+              <motion.div
+                key="banking"
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 50 }}
                 transition={{ type: "spring", damping: 25, stiffness: 200 }}
-                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-black"
+                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-zinc-900 flex flex-col items-center justify-center gap-6 p-8"
               >
-                <a 
-                  href="https://chefcognito-anshuman.vercel.app/" 
-                  target="_blank" 
+                <div className="text-center space-y-2">
+                  <h2 className="text-white text-xl font-bold">Corporate Banking Profitability & Risk</h2>
+                  <p className="text-zinc-400 text-sm max-w-sm">GitHub repositories cannot be shown in an iframe. Click below to open the project on GitHub.</p>
+                </div>
+                <a
+                  href="https://github.com/anshumann303/Corporate-Banking-Profitability-and-Risk-Dashboard"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute top-4 right-4 px-4 py-2 bg-black/50 hover:bg-black/70 backdrop-blur-md border border-white/20 text-white text-sm font-medium rounded-full z-50 flex items-center gap-2 transition-colors pointer-events-auto"
+                  className="flex items-center gap-2 px-6 py-3 bg-blue-500 hover:bg-blue-400 text-white font-semibold rounded-full transition-colors"
                 >
                   <ExternalLink size={16} />
-                  Go to Project Website
+                  Open on GitHub
                 </a>
-                <iframe 
-                  src="https://chefcognito-anshuman.vercel.app/" 
-                  className="w-full h-full border-none pointer-events-auto bg-white"
-                  title="ChefCognito"
-                  sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
-                />
               </motion.div>
             )}
-            {activeApp === 'aivideo' && (
-              <motion.div 
-                key="aivideo"
+            {activeApp === 'zomato' && (
+              <motion.div
+                key="zomato"
                 initial={{ opacity: 0, y: 50 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: 50 }}
                 transition={{ type: "spring", damping: 25, stiffness: 200 }}
-                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-black"
+                className="absolute top-0 left-0 right-0 bottom-16 sm:bottom-12 bg-zinc-900 flex flex-col items-center justify-center gap-6 p-8"
               >
-                <a 
-                  href="https://ai-video-assistant-p9xacbk3v5kgskn623xgso.streamlit.app/" 
-                  target="_blank" 
+                <div className="text-center space-y-2">
+                  <h2 className="text-white text-xl font-bold">Zomato Restaurant Ratings — EDA</h2>
+                  <p className="text-zinc-400 text-sm max-w-sm">GitHub repositories cannot be shown in an iframe. Click below to open the project on GitHub.</p>
+                </div>
+                <a
+                  href="https://github.com/anshumann303/Zomato-EDA-Analysis"
+                  target="_blank"
                   rel="noopener noreferrer"
-                  className="absolute top-4 right-4 px-4 py-2 bg-black/50 hover:bg-black/70 backdrop-blur-md border border-white/20 text-white text-sm font-medium rounded-full z-50 flex items-center gap-2 transition-colors pointer-events-auto"
+                  className="flex items-center gap-2 px-6 py-3 bg-amber-500 hover:bg-amber-400 text-black font-semibold rounded-full transition-colors"
                 >
                   <ExternalLink size={16} />
-                  Go to Project Website
+                  Open on GitHub
                 </a>
-                <iframe 
-                  src="https://ai-video-assistant-p9xacbk3v5kgskn623xgso.streamlit.app/" 
-                  className="w-full h-full border-none pointer-events-auto bg-white"
-                  title="AI Video Assistant"
-                  sandbox="allow-scripts allow-same-origin allow-popups allow-forms"
-                />
               </motion.div>
             )}
             {activeApp === 'game2048' && (

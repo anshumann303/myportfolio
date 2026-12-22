@@ -61,6 +61,7 @@ export const HomeScreen = () => {
     document.addEventListener('visibilitychange', handleVisibilityChange);
     return () => document.removeEventListener('visibilitychange', handleVisibilityChange);
   }, []);
+
   // Lock body scroll when lightbox is open
   useEffect(() => {
     if (photoOpen || bannerOpen) {
@@ -100,7 +101,7 @@ export const HomeScreen = () => {
               Arcade
             </Link>
             <a
-              href="https://drive.google.com/file/d/1PlWCqyGu3i6vJj5k860gZiksWAKrrsI7/view?usp=sharing"
+              href="https://drive.google.com/file/d/1hD17PZG9y9smJnhnzP34FD_FbnpIg5pA/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold active:scale-95 transition-all border shadow-md backdrop-blur-md ${
@@ -131,23 +132,19 @@ export const HomeScreen = () => {
         </div>
       </div>
 
-      {/* ── Profile Photo Lightbox ── */}
+      {/* Profile Photo Lightbox */}
       {photoOpen && (
         <div
           className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-8"
           style={{ animation: 'fcb-lb-bg 0.25s ease forwards' }}
           onClick={() => setPhotoOpen(false)}
         >
-          {/* Backdrop */}
           <div className="absolute inset-0 bg-black/80 backdrop-blur-md" />
-
-          {/* Frame */}
           <div
             className="relative z-10 flex flex-col items-center gap-4"
             style={{ animation: 'fcb-lb-pop 0.3s cubic-bezier(0.34,1.56,0.64,1) forwards' }}
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Glowing ring */}
             <div className="relative rounded-2xl p-[3px] bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 shadow-2xl shadow-emerald-500/30">
               <div className="rounded-[14px] overflow-hidden w-64 h-64 sm:w-80 sm:h-80">
                 <img
@@ -158,14 +155,10 @@ export const HomeScreen = () => {
                 />
               </div>
             </div>
-
-            {/* Name tag */}
             <div className="flex flex-col items-center gap-0.5">
               <span className="text-white font-bold text-lg tracking-tight" style={{ fontFamily: 'Inter, system-ui, sans-serif' }}>Anshuman Lawankar</span>
               <span className="text-emerald-400 text-xs font-mono">@anshumanlawankar</span>
             </div>
-
-            {/* Close button */}
             <button
               onClick={() => setPhotoOpen(false)}
               aria-label="Close"
@@ -174,7 +167,6 @@ export const HomeScreen = () => {
               <X className="w-4 h-4" />
             </button>
           </div>
-
           <style>{`
             @keyframes fcb-lb-bg  { from { opacity: 0 } to { opacity: 1 } }
             @keyframes fcb-lb-pop { from { opacity: 0; transform: scale(0.7) } to { opacity: 1; transform: scale(1) } }
@@ -182,35 +174,29 @@ export const HomeScreen = () => {
         </div>
       )}
 
-      {/* ── Banner Lightbox ── */}
+      {/* Banner Lightbox */}
       {bannerOpen && (
         <div
           className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-8"
           style={{ animation: 'fcb-lb-bg 0.25s ease forwards' }}
           onClick={() => setBannerOpen(false)}
         >
-          {/* Backdrop */}
           <div className="absolute inset-0 bg-black/85 backdrop-blur-md" />
-
-          {/* Frame */}
           <div
             className="relative z-10 flex flex-col items-center gap-4 w-full max-w-3xl"
             style={{ animation: 'fcb-lb-pop 0.3s cubic-bezier(0.34,1.56,0.64,1) forwards' }}
             onClick={(e) => e.stopPropagation()}
           >
-            {/* Glowing border */}
             <div className="relative rounded-2xl p-[2px] bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 shadow-2xl shadow-emerald-500/30 w-full">
               <div className="rounded-[14px] overflow-hidden w-full">
                 <img
                   src="/my-new-bg.jpg"
-                  alt="Anshuman Lawankar - Banner"
+                  alt="Anshuman Lawankar - Data Analyst"
                   className="w-full h-auto object-cover"
                   draggable={false}
                 />
               </div>
             </div>
-
-            {/* Close button */}
             <button
               onClick={() => setBannerOpen(false)}
               aria-label="Close banner"
@@ -219,7 +205,6 @@ export const HomeScreen = () => {
               <X className="w-4 h-4" />
             </button>
           </div>
-
           <style>{`
             @keyframes fcb-lb-bg  { from { opacity: 0 } to { opacity: 1 } }
             @keyframes fcb-lb-pop { from { opacity: 0; transform: scale(0.7) } to { opacity: 1; transform: scale(1) } }
@@ -227,7 +212,7 @@ export const HomeScreen = () => {
         </div>
       )}
 
-      {/* Profile Info — frosted glass panel for readability over the animated background */}
+      {/* Profile Info */}
       <div className="relative rounded-2xl bg-zinc-950 border border-white/[0.06] px-5 py-6 sm:px-7 sm:py-7 space-y-6">
         <div className="space-y-1.5">
           <h1
@@ -288,20 +273,18 @@ export const HomeScreen = () => {
         {/* Bio */}
         <div className="text-sm sm:text-base text-zinc-400 leading-relaxed space-y-4 max-w-2xl">
           <p>
-            Final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span> and full-stack developer specializing in the{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">MERN</span>{' '}
-            stack and{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">AI Integration</span>.
-            I build scalable, AI-powered software that transforms complex ideas into{' '}
-            <span className="italic text-white">fast, reliable</span> and production-ready apps.
+            Final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span> and aspiring data analyst working with{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">SQL</span>
+            {', '}Python,{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">Power BI</span>
+            {' '}and Excel.
           </p>
           <p>
-            As an <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span>, I have hands-on experience in{' '}
-            <span className="text-white font-semibold">GEN AI workflows, RAG pipelines,</span> and integrating LLMs into{' '}
-            <span className="text-white font-semibold">Production-ready apps</span>. I build softwares that scales from responsive frontends to robust backend systems while leveraging AI to create smarter user experiences.
+            I clean messy data, build dashboards and explain what the numbers mean — from customer retention to banking profitability. I'm also an{' '}
+            <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span>.
           </p>
           <p>
-            Beyond coding, I'm a tech content creator passionate about building developer communities. When I’m not coding, I’m{' '}
+            Beyond data, I'm a tech content creator. When I'm not working, I'm{' '}
             <button
               onClick={() => scrollToSection('projects')}
               className="text-white font-medium underline underline-offset-4 decoration-zinc-700 hover:decoration-white transition-colors"
@@ -334,9 +317,8 @@ export const HomeScreen = () => {
                   : 'linear-gradient(135deg, #e8f5e9 0%, #f5f5f5 60%)'
               }}
             >
-              {/* Top row: album art + info + equalizer/play */}
+              {/* Top row: album art + info + equalizer */}
               <div className="flex items-center gap-3 px-4 pt-4 pb-3">
-                {/* Album Art */}
                 <div className="relative w-14 h-14 rounded-lg overflow-hidden flex-shrink-0 shadow-lg shadow-black/50">
                   <img
                     src="https://i.scdn.co/image/ab67616d0000b2736404721c1943d5069f0805f3"
@@ -344,15 +326,11 @@ export const HomeScreen = () => {
                     className="w-full h-full object-cover"
                   />
                 </div>
-
-                {/* Track info */}
                 <div className="flex-1 min-w-0">
                   <p className={`text-sm font-bold truncate leading-tight ${isDark ? 'text-white' : 'text-zinc-900'}`}>Sunn Raha Hai</p>
                   <p className={`text-xs truncate mt-0.5 ${isDark ? 'text-zinc-400' : 'text-zinc-600'}`}>Ankit Tiwari</p>
                   <p className={`text-[10px] truncate mt-0.5 ${isDark ? 'text-zinc-500' : 'text-zinc-400'}`}>Aashiqui 2 · 2013</p>
                 </div>
-
-                {/* Equalizer (animates only when playing) OR static bars when paused */}
                 <div className="flex items-end gap-[3px] h-6 flex-shrink-0 px-1">
                   {[4, 7, 5, 9, 6, 8, 4].map((h, i) => (
                     <span
@@ -371,9 +349,8 @@ export const HomeScreen = () => {
                 </div>
               </div>
 
-              {/* Progress bar row */}
+              {/* Progress bar */}
               <div className="px-4 pb-3">
-                {/* Seek bar */}
                 <div
                   className={`relative h-1 rounded-full cursor-pointer group/bar ${isDark ? 'bg-white/10' : 'bg-black/10'}`}
                   onClick={(e) => {
@@ -384,19 +361,15 @@ export const HomeScreen = () => {
                     setCurrentTime(newTime);
                   }}
                 >
-                  {/* Filled portion */}
                   <div
                     className="absolute top-0 left-0 h-full bg-[#1DB954] rounded-full transition-all"
                     style={{ width: `${duration ? (currentTime / duration) * 100 : 0}%` }}
                   />
-                  {/* Thumb dot */}
                   <div
                     className="absolute top-1/2 -translate-y-1/2 w-3 h-3 bg-white rounded-full shadow opacity-0 group-hover/bar:opacity-100 transition-opacity"
                     style={{ left: `calc(${duration ? (currentTime / duration) * 100 : 0}% - 6px)` }}
                   />
                 </div>
-
-                {/* Time labels */}
                 <div className="flex justify-between mt-1.5">
                   <span className={`text-[9px] tabular-nums ${isDark ? 'text-zinc-600' : 'text-zinc-400'}`}>
                     {Math.floor(currentTime / 60)}:{String(Math.floor(currentTime % 60)).padStart(2, '0')}
@@ -408,9 +381,8 @@ export const HomeScreen = () => {
                 </div>
               </div>
 
-              {/* Bottom bar: play button + Spotify branding */}
+              {/* Bottom bar: play + Spotify branding */}
               <div className={`flex items-center justify-between px-4 py-2 border-t ${isDark ? 'border-white/[0.05]' : 'border-black/[0.06]'}`}>
-                {/* Play / Pause button */}
                 <button
                   onClick={() => {
                     if (!audioRef.current) return;
@@ -426,19 +398,15 @@ export const HomeScreen = () => {
                   aria-label={isPlaying ? 'Pause' : 'Play'}
                 >
                   {isPlaying ? (
-                    /* Pause icon */
                     <svg className="w-3.5 h-3.5 text-black" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M6 4h4v16H6V4zm8 0h4v16h-4V4z"/>
                     </svg>
                   ) : (
-                    /* Play icon */
                     <svg className="w-3.5 h-3.5 text-black ml-0.5" viewBox="0 0 24 24" fill="currentColor">
                       <path d="M8 5v14l11-7z"/>
                     </svg>
                   )}
                 </button>
-
-                {/* Open on Spotify link */}
                 <a
                   href="https://open.spotify.com/track/5PvwPy5eRO8BPwpRzCHK3D"
                   target="_blank"
@@ -468,8 +436,8 @@ export const HomeScreen = () => {
               onClick={() => scrollToSection('projects')}
               className="flex flex-col text-left hover:opacity-80 transition-opacity group"
             >
-              <span className="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">4+</span>
-              <span className="text-[10px] text-zinc-500 leading-tight">Projects Built</span>
+              <span className="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">3+</span>
+              <span className="text-[10px] text-zinc-500 leading-tight">DA Projects</span>
             </button>
 
             <a
@@ -479,7 +447,7 @@ export const HomeScreen = () => {
               className="flex flex-col text-left hover:opacity-80 transition-opacity group"
             >
               <span className="text-xl font-bold text-white group-hover:text-emerald-400 transition-colors">3+</span>
-              <span className="text-[10px] text-zinc-500 leading-tight">Contest Participated</span>
+              <span className="text-[10px] text-zinc-500 leading-tight">Certifications</span>
             </a>
           </div>
 
@@ -489,13 +457,13 @@ export const HomeScreen = () => {
             <div className="space-y-4">
               <div className="group relative border-l-2 border-emerald-500/30 pl-4 py-1 hover:border-emerald-500 transition-colors">
                 <p className="text-sm text-zinc-300 leading-relaxed">
-                  <span className="text-white font-semibold">Certified Oracle Generative AI Professional</span> focusing on large language models and prompt engineering.
+                  <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span> — hands-on with LLMs, prompt engineering and applied GenAI.
                 </p>
               </div>
 
               <div className="group relative border-l-2 border-teal-500/30 pl-4 py-1 hover:border-teal-500 transition-colors">
                 <p className="text-sm text-zinc-300 leading-relaxed">
-                  <span className="text-white font-semibold">Qualified for Naukri Young Turks Aptitude Test</span> selected through competitive screening.
+                  <span className="text-white font-semibold">Qualified for Naukri Young Turks Aptitude Test</span> — selected through competitive national screening.
                 </p>
               </div>
             </div>

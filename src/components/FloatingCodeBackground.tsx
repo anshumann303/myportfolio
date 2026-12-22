@@ -1,18 +1,17 @@
 import { useEffect, useRef, useMemo } from "react";
 
 const CODE_TOKENS = [
-  "const", "let", "async", "await", "return", "import", "export",
-  "function", "class", "extends", "interface", "type", "enum",
-  "if", "else", "for", "while", "try", "catch", "new", "void",
-  "=>", "===", "!==", "&&", "||", "??", "?.", "...", "::",
-  "{}", "[]", "()", "</>", "<div>", "<App />",
-  "true", "false", "null", "undefined",
-  "useState()", "useEffect()", "fetch()", ".then()", ".catch()",
-  "console.log", "Array.map", "Promise.all", "Object.keys",
-  "npm run dev", "git push", "docker run",
-  "0x1A3F", "PORT=3000", "200 OK", "404", "500",
-  "SELECT *", "WHERE id=", "ORDER BY",
-  "// TODO", "/* fix */", "@decorator", "{ ...props }",
+  "SELECT", "GROUP BY", "JOIN", "OVER()", "PARTITION BY",
+  "CASE WHEN", "WHERE", "ORDER BY", "HAVING", "DISTINCT",
+  "df.groupby()", "pd.merge()", "df.dropna()", "df.describe()",
+  "CALCULATE()", "SUMX()", "RELATED()", "DIVIDE()",
+  "XLOOKUP", "VLOOKUP", "PIVOT TABLE", "POWER QUERY",
+  "p < 0.05", "r = 0.87", "ANOVA", "std_dev",
+  "plt.show()", "sns.heatmap()", "df.corr()",
+  "NaN", "NULL", "LEFT JOIN", "INNER JOIN",
+  "git push", "numpy", "pandas", "DAX",
+  "KPI", "RFM", "churn", "retention",
+  "dashboard", "measure", "schema",
 ];
 
 interface Token {
