@@ -284,7 +284,7 @@ export const HomeScreen = () => {
             </span>
           </p>
           <p>
-            I clean messy data, build dashboards and explain what the numbers mean, from customer retention to banking profitability. I've completed the Complete Data Analytics Course from Sheryians Coding School, and I'm also an{' '}
+            I clean messy data, build dashboards and explain what the numbers mean, from customer retention to banking profitability. I've completed the <span className="text-white font-semibold">Complete Data Analytics Course from Sheryians Coding School</span>, and I'm also an{' '}
             <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span>.
           </p>
           <p>
