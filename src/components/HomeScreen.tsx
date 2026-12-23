@@ -254,14 +254,14 @@ export const HomeScreen = () => {
             >
               <Linkedin className="w-4 h-4" />
             </a>
-            <a
-              href="mailto:lawankaranshuman@gmail.com"
+            <Link
+              to="/contact"
               className="hover:text-white transition-colors"
               aria-label="Email"
               title="lawankaranshuman@gmail.com"
             >
               <Mail className="w-4 h-4" />
-            </a>
+            </Link>
           </div>
 
           <div className="flex items-center gap-3 pt-2">

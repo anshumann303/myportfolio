@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
-import { Home, Github, Linkedin, Mail, Briefcase, FolderGit2, Code2 } from 'lucide-react';
+import { Home, Github, Linkedin, Mail, FolderGit2, Code2 } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
 
 interface DockItem {
   icon: React.ReactNode;
@@ -13,6 +14,7 @@ interface DockItem {
 
 const FloatingDock = () => {
   const [tooltip, setTooltip] = useState<string | null>(null);
+  const navigate = useNavigate();
 
   const scrollTo = (id: string) => {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
@@ -58,9 +60,8 @@ const FloatingDock = () => {
       id: 'email',
       icon: <Mail size={20} />,
       label: 'Email',
-      action: () => { window.location.href = 'mailto:lawankaranshuman@gmail.com'; },
-      external: true,
-      href: 'mailto:lawankaranshuman@gmail.com',
+      action: () => navigate('/contact'),
+      href: '/contact',
     },
 
   ];
