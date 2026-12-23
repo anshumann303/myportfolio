@@ -273,12 +273,15 @@ export const HomeScreen = () => {
         {/* Bio */}
         <div className="text-sm sm:text-base text-zinc-400 leading-relaxed space-y-4 max-w-2xl">
           <p>
-            I'm a final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span>, and an Aspiring data analyst. 
-            I work with{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">SQL</span>,{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Python</span>,{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Power BI</span>{' '}and{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Excel</span>.
+            I'm a final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span>, and an Aspiring data analyst.
+            <span className="block mt-1 flex flex-wrap sm:flex-nowrap items-center gap-y-1.5">
+              I work with{' '}
+              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-sm sm:text-base font-medium mx-1">SQL</span>,
+              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-sm sm:text-base font-medium mx-1">Python</span>,
+              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-sm sm:text-base font-medium mx-1">Power BI</span>
+              {' '}and{' '}
+              <span className="inline-flex items-center px-2.5 py-1 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-sm sm:text-base font-medium mx-1">Excel</span>.
+            </span>
           </p>
           <p>
             I clean messy data, build dashboards and explain what the numbers mean, from customer retention to banking profitability. I've completed the Complete Data Analytics Course from Sheryians Coding School, and I'm also an{' '}
