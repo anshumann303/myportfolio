@@ -190,7 +190,7 @@ export const HomeScreen = () => {
             <div className="relative rounded-2xl p-[2px] bg-gradient-to-br from-emerald-400 via-teal-400 to-cyan-500 shadow-2xl shadow-emerald-500/30 w-full">
               <div className="rounded-[14px] overflow-hidden w-full">
                 <img
-                  src="/my-new-bg.jpg"
+                  src="/Background.png"
                   alt="Anshuman Lawankar - Data Analyst"
                   className="w-full h-auto object-cover"
                   draggable={false}
