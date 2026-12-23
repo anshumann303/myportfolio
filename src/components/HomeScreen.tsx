@@ -273,7 +273,8 @@ export const HomeScreen = () => {
         {/* Bio */}
         <div className="text-sm sm:text-base text-zinc-400 leading-relaxed space-y-4 max-w-2xl">
           <p>
-            I'm a final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span>, and an aspiring data analyst. I work with{' '}
+            I'm a final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span>, and an Aspiring data analyst. 
+            I work with{' '}
             <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">SQL</span>,{' '}
             <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Python</span>,{' '}
             <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Power BI</span>{' '}and{' '}
