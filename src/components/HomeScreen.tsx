@@ -273,14 +273,14 @@ export const HomeScreen = () => {
         {/* Bio */}
         <div className="text-sm sm:text-base text-zinc-400 leading-relaxed space-y-4 max-w-2xl">
           <p>
-            Final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span> and aspiring data analyst working with{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">SQL</span>
-            {', '}Python,{' '}
-            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium mx-0.5">Power BI</span>
-            {' '}and Excel.
+            I'm a final-year IT student at <span className="text-white font-semibold">Sipna COET, Amravati</span>, and an aspiring data analyst. I work with{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">SQL</span>,{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Python</span>,{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Power BI</span>{' '}and{' '}
+            <span className="inline-flex items-center px-2 py-0.5 rounded-md bg-zinc-900 border border-zinc-800 text-zinc-300 text-xs font-medium">Excel</span>.
           </p>
           <p>
-            I clean messy data, build dashboards and explain what the numbers mean — from customer retention to banking profitability. I'm also an{' '}
+            I clean messy data, build dashboards and explain what the numbers mean, from customer retention to banking profitability. I've completed the Complete Data Analytics Course from Sheryians Coding School, and I'm also an{' '}
             <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span>.
           </p>
           <p>
@@ -457,13 +457,13 @@ export const HomeScreen = () => {
             <div className="space-y-4">
               <div className="group relative border-l-2 border-emerald-500/30 pl-4 py-1 hover:border-emerald-500 transition-colors">
                 <p className="text-sm text-zinc-300 leading-relaxed">
-                  <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span> — hands-on with LLMs, prompt engineering and applied GenAI.
+                  <span className="text-white font-semibold">Complete Data Analytics Course, Sheryians Coding School</span> — training in data analytics.
                 </p>
               </div>
 
               <div className="group relative border-l-2 border-teal-500/30 pl-4 py-1 hover:border-teal-500 transition-colors">
                 <p className="text-sm text-zinc-300 leading-relaxed">
-                  <span className="text-white font-semibold">Qualified for Naukri Young Turks Aptitude Test</span> — selected through competitive national screening.
+                  <span className="text-white font-semibold">Oracle Certified Generative AI Professional</span> — hands-on with LLMs, prompt engineering and applied GenAI.
                 </p>
               </div>
             </div>
