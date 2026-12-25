@@ -101,7 +101,7 @@ export const HomeScreen = () => {
               Arcade
             </Link>
             <a
-              href="https://drive.google.com/file/d/1ZK2eWIhxzeKLPb1WMP43fCDnhE7WDGxw/view?usp=sharing"
+              href="https://drive.google.com/file/d/103nGgTiyaBF38ojiRyEwfN-uwtmef-jV/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold active:scale-95 transition-all border shadow-md backdrop-blur-md ${
